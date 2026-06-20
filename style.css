@@ -1,0 +1,23 @@
+#traffic {
+  width: 400px;
+  border: 2px solid black;
+  padding: 10px;
+  margin: 20px auto;
+  border-radius: 10px;
+  background-color: aliceblue;
+}
+select {
+  width: 100%;
+  padding: 5px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+button {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #00f0ff;
+  font-weight: bold;
+  color: black;
+}
